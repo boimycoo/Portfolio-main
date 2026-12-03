@@ -271,7 +271,7 @@ function App() {
             <div className="hero-orbit orbit-one" />
             <div className="hero-orbit orbit-two" />
             <div className="portrait-frame">
-              <img src="/asset/DSC_4357.jpg" alt="Olawale Olagoke" />
+              <img src={`${import.meta.env.BASE_URL}asset/DSC_4357.jpg`} alt="Olawale Olagoke" />
             </div>
             <div className="hero-sticker">
               <Asterisk size={19} />
