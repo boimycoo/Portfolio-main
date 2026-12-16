@@ -116,8 +116,8 @@ const projects = [
     focus: "Public landing page & corporate portals",
     description: "Designed and developed public-facing pages with responsive layouts, SEO, and performance in mind.",
     outcome: "Live public website and corporate web pages for DOTS Loan.",
-    stack: "React.js · HTML5 · SCSS/CSS3 · Vite",
-    href: "https://web.dots.com.ng",
+    stack: "Next.js · Tailwind CSS · TypeScript",
+    href: "https://dots-webapp-production.up.railway.app/",
   },
   {
     number: "05",
